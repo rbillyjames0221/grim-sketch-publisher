@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Grim Sketch Publisher</title>
+  <meta name="description" content="Privacy Policy for Grim Sketch Publisher, a local personal desktop uploader for TikTok and YouTube." />
+  <style>
+    :root {
+      --bg: #0a0b0d;
+      --surface: #121418;
+      --border: #252830;
+      --text: #eae8e1;
+      --muted: #a3a6b0;
+      --accent: #c92c2c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header, main, footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.92rem;
+    }
+    nav a:hover { color: var(--text); }
+    h1 {
+      font-size: 1.9rem;
+      margin: 18px 0 6px;
+      border-left: 4px solid var(--accent);
+      padding-left: 14px;
+    }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { font-size: 1.15rem; margin-top: 26px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #1b1e24;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 40px;
+    }
+    a { color: #e26d6d; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html">GRIM <span>SKETCH</span> PUBLISHER</a>
+    <nav>
+      <a href="./index.html">Overview</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 25, 2026 &middot; Application: Grim Sketch Publisher</p>
+
+    <p>
+      This Privacy Policy explains how <strong>Grim Sketch Publisher</strong> ("the App") handles data when
+      connecting to the creator's TikTok and YouTube accounts via their official APIs.
+    </p>
+
+    <h2>1. Who Uses the App</h2>
+    <p>
+      Grim Sketch Publisher is a single-creator, locally run desktop command-line utility. It is not offered
+      as a public SaaS platform and does not collect personal information from external visitors or third-party users.
+    </p>
+
+    <h2>2. Data Accessed via Official APIs</h2>
+    <ul>
+      <li>
+        <strong>TikTok API (<code>user.info.basic</code>, <code>video.upload</code>, <code>video.publish</code>):</strong>
+        Basic account display details (such as creator nickname and open ID), publishing eligibility metadata
+        returned by <code>creator_info</code>, and video upload/publish status IDs for content explicitly submitted
+        by the creator.
+      </li>
+      <li>
+        <strong>YouTube Data API v3:</strong> Basic channel metadata (channel title and video count) and
+        upload/caption/thumbnail actions for videos explicitly submitted by the creator.
+      </li>
+    </ul>
+
+    <h2>3. Local Storage Only</h2>
+    <p>
+      OAuth 2.0 access tokens, refresh tokens, client configuration files, and upload history logs are stored
+      <strong>exclusively on the creator's local computer</strong> inside ignored secret directories. The App
+      does not operate any cloud database, external backend server, analytics service, or advertising network.
+    </p>
+
+    <h2>4. Data Sharing &amp; Sale</h2>
+    <p>
+      We do not sell, rent, trade, or share any account data, OAuth credentials, or media files with third parties.
+      Data is transmitted solely over HTTPS directly between the creator's local machine and official TikTok or
+      Google API endpoints.
+    </p>
+
+    <h2>5. Retention, Deletion &amp; Revoking Access</h2>
+    <p>
+      The creator can revoke access and delete all stored data at any time by:
+    </p>
+    <ul>
+      <li>Revoking <strong>Grim Sketch Publisher</strong> inside TikTok Settings (<em>Security &amp; Permissions → Manage App Permissions</em>) or Google Account Permissions (<em>Third-party apps &amp; services</em>).</li>
+      <li>Deleting the local <code>publisher/.secrets/</code> directory and <code>publisher/history.json</code> file on the creator's computer.</li>
+    </ul>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      Updates to this Privacy Policy will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For questions about this Privacy Policy, contact the Grim Sketch channel owner via the contact email
+      listed on the app developer portal or channel About page.
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Grim Sketch Publisher &middot; <a href="./index.html">Back to Overview</a> &middot; <a href="./terms.html">Terms of Service</a></p>
+  </footer>
+</body>
+</html>

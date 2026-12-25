@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grim Sketch Publisher — Official App Page</title>
+  <meta name="description" content="Grim Sketch Publisher is a personal desktop publishing utility for uploading original short-form animated horror and mystery episodes to TikTok and YouTube." />
+  <style>
+    :root {
+      --bg: #0a0b0d;
+      --surface: #121418;
+      --border: #252830;
+      --text: #eae8e1;
+      --muted: #a3a6b0;
+      --accent: #c92c2c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header, main, footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.92rem;
+    }
+    nav a:hover { color: var(--text); }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 18px 0 12px;
+      border-left: 4px solid var(--accent);
+      padding-left: 14px;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 28px;
+      color: var(--text);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 16px 0;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #1b1e24;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 40px;
+    }
+    a { color: #e26d6d; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html">GRIM <span>SKETCH</span> PUBLISHER</a>
+    <nav>
+      <a href="./index.html">Overview</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Grim Sketch Publisher</h1>
+    <p>
+      <strong>Grim Sketch Publisher</strong> is a personal, local desktop command-line tool created for the
+      <strong>Grim Sketch</strong> horror and mystery storytelling studio. It is used solely by the channel owner
+      to upload finished, original short-form animated episodes directly from the creator's local workstation
+      to their own TikTok and YouTube accounts.
+    </p>
+
+    <div class="card">
+      <h2>How TikTok Integration Works</h2>
+      <ul>
+        <li>
+          <strong>Login Kit (<code>user.info.basic</code>):</strong> Authenticates the creator locally using
+          OAuth 2.0 with PKCE via loopback redirect (<code>http://127.0.0.1:8766/callback</code>) and confirms
+          the target creator account before any upload begins.
+        </li>
+        <li>
+          <strong>Content Posting API (<code>video.upload</code>):</strong> Transfers finished vertical
+          <code>9:16</code> MP4 videos directly into the creator's TikTok inbox/drafts so the creator can
+          review audio, cover image, and caption before publishing.
+        </li>
+        <li>
+          <strong>Content Posting API (<code>video.publish</code>):</strong> Supports optional,
+          creator-initiated direct posting with caption, privacy level, and interaction settings chosen
+          locally prior to upload.
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>How YouTube Integration Works</h2>
+      <p>
+        Using Google OAuth 2.0 for desktop apps and the YouTube Data API v3, the tool uploads finished
+        MP4 episodes, attaches custom thumbnails and SRT captions, and records upload history locally on
+        the creator's machine to prevent accidental duplicates.
+      </p>
+    </div>
+
+    <h2>Data Handling &amp; Security</h2>
+    <p>
+      Grim Sketch Publisher has no remote backend server, no advertising, no analytics trackers, and no
+      third-party user sign-ups. OAuth tokens and upload history remain strictly on the creator's local
+      computer. Please review our <a href="./privacy.html">Privacy Policy</a> and
+      <a href="./terms.html">Terms of Service</a> for full details.
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Grim Sketch Publisher &middot; Last updated December 25, 2026</p>
+  </footer>
+</body>
+</html>
